@@ -7,7 +7,7 @@
     <meta name="description" content="Sinopse, elenco e avaliações de filmes do catálogo." />
     <title>Detalhes do filme | CineAtlas</title>
     <link rel="stylesheet" href="output.css?v=warm-dark-theme-5" />
-    <script type="module" src="./script.js"></script>
+    <script type="module" src="../dist/script.js"></script>
   </head>
   <body class="min-h-screen bg-transparent font-sans text-slate-100 antialiased">
     <header class="border-b border-white/10 bg-slate-950/70">
@@ -45,6 +45,7 @@
             </p>
             <p class="mt-2 text-sm text-slate-300">Direção: <span id="diretor-filme"></span></p>
             <p class="mt-6 max-w-3xl text-base leading-8 text-slate-300" id="sinopse-filme"></p>
+            <p id="aviso-conteudo" class="mt-4 max-w-3xl rounded-lg border border-amber-300/30 bg-amber-300/10 px-4 py-3 text-sm leading-6 text-amber-100" role="note" hidden></p>
 
             <div class="mt-8 grid max-w-2xl gap-4 sm:grid-cols-2">
               <section class="rounded-2xl border border-white/10 bg-slate-900/75 p-5" aria-labelledby="rotulo-nota-catalogo">

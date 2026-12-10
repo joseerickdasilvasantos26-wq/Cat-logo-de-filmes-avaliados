@@ -1,11 +1,13 @@
 {
   "name": "Catálogo_de_filmes_avaliados",
   "version": "1.0.0",
-  "main": "index.js",
+  "type": "module",
+  "main": "dist/script.js",
 
   "scripts": {
-    "dev": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
-    "build": "tailwindcss -i ./src/input.css -o ./src/output.css --minify"
+    "dev": "tsc && tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./src/output.css --minify && tsc",
+    "check": "tsc --noEmit"
   },
 
   "keywords":[],
@@ -13,6 +15,7 @@
   "license": "ISC",
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.3",
+    "typescript": "^6.0.3",
     "tailwindcss": "^4.3.3"
   },
   "description": ""
